@@ -1,0 +1,66 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: #f5f5f5;
+}
+
+.form-signin {
+  width: 100%;
+  max-width: 330px;
+  padding: 15px;
+  margin: auto;
+}
+
+.form-signin .checkbox {
+  font-weight: 400;
+}
+
+.form-signin .form-floating:focus-within {
+  z-index: 2;
+}
+
+.form-signin input[type="email"] {
+  margin-bottom: -1px;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="password"] {
+  margin-bottom: 10px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/*adicionando cor nos botões*/
+
+.btn-primary {
+  background-color: #000000; 
+  border-color: #000000;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #bab8b5; /* tom mais claro quando passa o mouse */
+  border-color: #bab8b5;
+}
+
+/*customizando os links*/
+
+/* Mudando a cor de todos os links dentro de <p> */
+p a:not(.btn) {
+  color: #000000; /* preto */
+  text-decoration: none; /* sem sublinhado */
+}
+
+p a:not(.btn):hover { /*coloquei o not(.btn) para nao sublinhar os botões*/
+  color: #555555; /* cinza ao passar o mouse */
+  text-decoration: underline; /* só sublinha links normais */
+}
+
